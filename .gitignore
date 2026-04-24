@@ -1,0 +1,22 @@
+# Frontend
+Frontend/node_modules/
+Frontend/dist/
+Frontend/.vite/
+
+# Backend
+Backend/MyApi/bin/
+Backend/MyApi/obj/
+Backend/MyApi/tasks.db-shm
+Backend/MyApi/tasks.db-wal
+
+# IDE
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# OS
+Thumbs.db
+.DS_Store
